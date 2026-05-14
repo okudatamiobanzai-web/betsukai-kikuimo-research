@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>売れる菊芋ふるさと納税 リサーチ｜別海町ラベージ向け｜2026-05-13</title>
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --muted: #555;
+    --line: #e4e4e4;
+    --accent: #1f4e79;
+    --accent-light: #e8f0f7;
+    --bg-soft: #fafafa;
+    --warn-bg: #fff7e6;
+    --warn-border: #d97706;
+    --ok-bg: #e8f5e9;
+    --ok-border: #2e7d32;
+    --ng-bg: #fdecea;
+    --ng-border: #c62828;
+    --highlight-bg: #fff9c4;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Sans", "Yu Gothic", "Meiryo", system-ui, sans-serif;
+    color: var(--ink);
+    line-height: 1.75;
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 40px 28px 80px;
+    background: #fff;
+    font-size: 15.5px;
+  }
+  header.cover {
+    border-bottom: 3px solid var(--accent);
+    padding-bottom: 24px;
+    margin-bottom: 36px;
+  }
+  header.cover .eyebrow {
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    margin-bottom: 8px;
+  }
+  header.cover h1 {
+    font-size: 28px;
+    margin: 0 0 16px;
+    line-height: 1.4;
+  }
+  header.cover .meta {
+    font-size: 13px;
+    color: var(--muted);
+  }
+  h2 {
+    font-size: 22px;
+    color: var(--accent);
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 6px;
+    margin: 48px 0 20px;
+  }
+  h3 {
+    font-size: 18px;
+    margin: 28px 0 12px;
+    padding-left: 12px;
+    border-left: 4px solid var(--accent);
+  }
+  h4 {
+    font-size: 15.5px;
+    margin: 18px 0 8px;
+    color: var(--accent);
+  }
+  p { margin: 0 0 12px; }
+  ul, ol { padding-left: 22px; margin: 0 0 14px; }
+  li { margin-bottom: 4px; }
+  strong { color: var(--ink); background: var(--highlight-bg); padding: 0 2px; }
+  a { color: var(--accent); text-decoration: underline; word-break: break-all; }
+  code { background: #f3f3f3; padding: 1px 6px; border-radius: 3px; font-size: 0.9em; }
+
+  .tldr {
+    background: var(--accent-light);
+    border-left: 6px solid var(--accent);
+    padding: 18px 22px;
+    margin: 20px 0 32px;
+    border-radius: 4px;
+  }
+  .tldr h2 {
+    border: none;
+    margin: 0 0 10px;
+    padding: 0;
+    font-size: 17px;
+  }
+  .tldr ul { margin-bottom: 0; }
+
+  .callout {
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin: 14px 0;
+  }
+  .callout.warn { background: var(--warn-bg); border-left: 4px solid var(--warn-border); }
+  .callout.ok   { background: var(--ok-bg);   border-left: 4px solid var(--ok-border); }
+  .callout.ng   { background: var(--ng-bg);   border-left: 4px solid var(--ng-border); }
+  .callout-title { font-weight: 700; margin-bottom: 6px; }
+
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 12px 0 20px;
+    font-size: 13.5px;
+  }
+  th, td {
+    border: 1px solid var(--line);
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th { background: var(--bg-soft); font-weight: 600; }
+  tr:nth-child(even) td { background: #fcfcfc; }
+
+  .pill {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-right: 6px;
+  }
+  .pill-ok { background: var(--ok-bg); color: var(--ok-border); }
+  .pill-ng { background: var(--ng-bg); color: var(--ng-border); }
+  .pill-grey { background: #f3f3f3; color: var(--muted); }
+
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 14px 0; }
+  .card {
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 14px 16px;
+    background: var(--bg-soft);
+  }
+  .card h4 { margin-top: 0; }
+
+  .toc {
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    padding: 16px 22px;
+    border-radius: 6px;
+    margin-bottom: 36px;
+  }
+  .toc ol { margin: 0; padding-left: 22px; }
+  .toc a { text-decoration: none; }
+  .toc a:hover { text-decoration: underline; }
+
+  hr { border: none; border-top: 1px solid var(--line); margin: 36px 0; }
+
+  .source-list { font-size: 13px; }
+  .source-list li { margin-bottom: 3px; }
+
+  @media (max-width: 640px) {
+    body { padding: 24px 16px; font-size: 14.5px; }
+    h1 { font-size: 22px; }
+    .grid-2 { grid-template-columns: 1fr; }
+    table { font-size: 12.5px; }
+  }
+  @media print {
+    body { font-size: 11pt; max-width: none; }
+    h2 { page-break-after: avoid; }
+    table { page-break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<header class="cover">
+  <div class="eyebrow">FURUSATO-NOZEI RESEARCH BRIEF</div>
+  <h1>売れる菊芋ふるさと納税のためのリサーチ<br>— 別海町ラベージ（馬込農園）向け</h1>
+  <div class="meta">
+    調査日: 2026-05-13 ／ 対象プラットフォーム: ふるさとチョイス・楽天・さとふる・ふるなび・ANA・JRE・JAL・au PAY・セゾン・マイナビ ほか<br>
+    調査範囲: 競合事例 ／ マーケティング（効能・薬機法・需要） ／ 商品企画（保存・加工・許可）
+  </div>
+</header>
+
+<section class="tldr">
+  <h2>TL;DR — 30秒で読む結論</h2>
+  <ul>
+    <li><strong>道東は菊芋ふるさと納税の完全な空白地帯。</strong>北海道で出品しているのは沼田町（加工）と遠別町（生芋・赤菊芋）の2町のみ。釧路・根室・十勝管内はゼロ。</li>
+    <li><strong>勝ち筋は確立済み。</strong>①「赤菊芋・土付き・農薬不使用」②「イヌリン豊富・低糖質」訴求 ③生産者ストーリー ④kgの階段設計＋定期便 ⑤先行予約導線。</li>
+    <li><strong>菊芋は国内入手食材でイヌリン含有量No.1（15〜20%）かつ糖質0.1g/100g。</strong>「水溶性食物繊維」「低糖質」「健康維持」訴求は薬機法セーフで強力。</li>
+    <li><strong>サツマイモのカビ失敗とは保存条件が逆。</strong>土付き・冷蔵5〜13℃・通年クール便が正解。</li>
+    <li><strong>2023年法改正で菊芋茶・パウダー・チップは営業届出のみで製造可。</strong>許可ハードルが下がっている。</li>
+    <li><strong>別海町固有の独自軸は2つ:</strong> ①雪下越冬による春掘り＝糖度上昇ストーリー、②酪農の町×菊芋ポタージュ＋牛乳セット。</li>
+  </ul>
+</section>
+
+<nav class="toc">
+  <strong>目次</strong>
+  <ol>
+    <li><a href="#opportunity">市場機会 — なぜ別海町が今ここに参入すべきか</a></li>
+    <li><a href="#competitors">競合事例 — 既存の菊芋返礼品マップ</a></li>
+    <li><a href="#pricing">価格・規格の相場感</a></li>
+    <li><a href="#winning">勝ち商品の共通パターン</a></li>
+    <li><a href="#marketing">マーケティング — 効能・ターゲット・訴求ワード</a></li>
+    <li><a href="#yakuji">薬機法・景表法の OK／NG 線引き</a></li>
+    <li><a href="#planning">商品企画 — 保存・物流・加工・許可</a></li>
+    <li><a href="#betsukai-strategy">別海町としての戦略提言</a></li>
+    <li><a href="#sources">参考リンク</a></li>
+  </ol>
+</nav>
+
+<!-- =========== 1. OPPORTUNITY =========== -->
+<h2 id="opportunity">1. 市場機会 — なぜ別海町が今ここに参入すべきか</h2>
+
+<h3>1-1. 北海道のふるさと納税×菊芋 出品自治体</h3>
+<table>
+  <thead>
+    <tr><th>自治体</th><th>地域</th><th>形態</th><th>備考</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>沼田町</td><td>空知</td><td>加工特化（茶・パウダー・チップス・セット）</td><td>11,000円帯中心</td></tr>
+    <tr><td>遠別町</td><td>留萌</td><td>生芋（赤菊芋・土付き）</td><td>2kg=8,000円／3kg=12,000円</td></tr>
+    <tr><td>釧路・根室・十勝・別海・中標津・標津・浜中</td><td>道東</td><td>—</td><td><strong>菊芋の出品ゼロ</strong></td></tr>
+  </tbody>
+</table>
+
+<div class="callout ok">
+  <div class="callout-title">先行者利益のポジション</div>
+  道東は菊芋ふるさと納税の完全な空白地帯。「道東産菊芋」というカテゴリ自体を別海町が定義しに行ける。市場成熟済みの加工パウダー・茶ではなく、空きの大きい <strong>生芋 ×無農薬×赤菊芋×土付き</strong> から入るのが筋。
+</div>
+
+<h3>1-2. 北海道の民間流通は既に存在</h3>
+<ul>
+  <li>菊之助本舗（遠別産 赤菊芋）／余湖農園（空知）／一丸商店（北海道産菊芋ポタージュ・チップス・茶） など複数の生産者・加工事業者が稼働中</li>
+  <li>＝菊芋自体は北海道で「育つ・売れる」ことが既に証明済み。ふるさと納税の経路だけが手薄</li>
+</ul>
+
+<!-- =========== 2. COMPETITORS =========== -->
+<h2 id="competitors">2. 競合事例 — 既存の菊芋返礼品マップ</h2>
+
+<h3>2-1. 道内競合（最重要）</h3>
+<table>
+  <thead><tr><th>自治体</th><th>商品</th><th>内容量</th><th>寄付金額</th></tr></thead>
+  <tbody>
+    <tr><td>沼田町</td><td>菊芋茶 3袋入り 北海道産</td><td>3袋（TB約2g）</td><td>11,000円</td></tr>
+    <tr><td>沼田町</td><td>菊芋パウダー 4袋セット</td><td>4袋</td><td>11,000円帯</td></tr>
+    <tr><td>沼田町</td><td>菊芋セット（チップス2＋パウダー1＋茶1）</td><td>4点</td><td>11,000円帯</td></tr>
+    <tr><td>遠別町</td><td>遠別町産 土付き菊芋（赤）</td><td>約2kg</td><td>8,000円</td></tr>
+    <tr><td>遠別町</td><td>遠別町産 土付き菊芋（赤）</td><td>約3kg</td><td>12,000円</td></tr>
+  </tbody>
+</table>
+
+<h3>2-2. 全国の主要競合（参考）</h3>
+<table>
+  <thead><tr><th>自治体</th><th>商品の特徴</th><th>形態</th><th>寄付金額</th></tr></thead>
+  <tbody>
+    <tr><td>青森 五所川原市</td><td>赤菊芋ごぼう茶ブレンド</td><td>茶（7包）</td><td>7,000円</td></tr>
+    <tr><td>青森 五所川原市</td><td>赤菊芋パウダー100g</td><td>パウダー</td><td>10,000円</td></tr>
+    <tr><td>三重 明和町</td><td>生菊芋＋ソーラーシェアリング訴求</td><td>生1kg</td><td>主力帯</td></tr>
+    <tr><td>三重 明和町</td><td>加工品6点セット</td><td>詰め合わせ</td><td>高単価帯</td></tr>
+    <tr><td>茨城 五霞町</td><td>菊芋の甘酢漬け 大瓶2個</td><td>漬物</td><td>11,000円</td></tr>
+    <tr><td>茨城 五霞町</td><td>菊芋パウダー5袋セット</td><td>パウダー</td><td><strong>28,000円</strong></td></tr>
+    <tr><td>茨城 つくば市</td><td>自然栽培の菊芋・先行予約</td><td>生5kg</td><td>限定</td></tr>
+    <tr><td>愛知 豊田市</td><td>香嵐渓 菊芋味噌漬（八丁味噌25%）</td><td>漬物</td><td>—</td></tr>
+    <tr><td>福岡 糸島市</td><td>糸島育ち 菊いもチップス</td><td>80g×2袋</td><td>6,000円</td></tr>
+    <tr><td>熊本 菊池市</td><td>白金の森農園 菊芋チップス600g</td><td>チップス</td><td><strong>25,000円</strong></td></tr>
+    <tr><td>熊本 大津町</td><td>FSSC22000認証 パウダー・チップスセット</td><td>セット</td><td>13,000〜14,000円</td></tr>
+    <tr><td>宮崎 日向市</td><td>有機JAS 赤菊芋パウダー 定期便6回</td><td>計1.2kg</td><td><strong>84,000円</strong></td></tr>
+    <tr><td>鹿児島 志布志市</td><td>自然栽培 菊芋粉末270g</td><td>パウダー</td><td>15,000円</td></tr>
+  </tbody>
+</table>
+
+<!-- =========== 3. PRICING =========== -->
+<h2 id="pricing">3. 価格・規格の相場感</h2>
+
+<h3>3-1. 生芋の市場相場</h3>
+<table>
+  <thead><tr><th>規格</th><th>寄付金額</th><th>円/kg換算</th><th>代表例</th></tr></thead>
+  <tbody>
+    <tr><td>2kg 赤・土付き</td><td>8,000円</td><td>4,000円/kg</td><td>遠別町</td></tr>
+    <tr><td>3kg 赤・土付き</td><td>12,000円</td><td>4,000円/kg</td><td>遠別町</td></tr>
+    <tr><td>1kg 有機・イヌリン訴求</td><td>主力帯（7,000〜10,000円）</td><td>7,000〜10,000円/kg</td><td>明和町</td></tr>
+  </tbody>
+</table>
+<p>👉 生芋は <strong>1kgあたり 4,000〜10,000円換算</strong>。別海町は <strong>道東×無農薬×赤菊芋×土付き</strong> で <strong>5,000円/kg帯（2kg=10,000円、3kg=14,000円）</strong>がチャレンジ可能ラインと判断。</p>
+
+<h3>3-2. 加工品の相場</h3>
+<table>
+  <thead><tr><th>形態</th><th>内容量レンジ</th><th>寄付金額レンジ</th></tr></thead>
+  <tbody>
+    <tr><td>菊芋茶（TB）</td><td>7〜24包</td><td>7,000〜11,000円</td></tr>
+    <tr><td>パウダー お試し</td><td>50g</td><td>〜8,000円帯</td></tr>
+    <tr><td>パウダー 100g前後</td><td>100〜120g</td><td>10,000〜14,000円</td></tr>
+    <tr><td>パウダー 200〜270g</td><td>180〜270g</td><td>14,000〜15,000円</td></tr>
+    <tr><td>パウダー 大容量</td><td>500g〜1kg</td><td>28,000円以上</td></tr>
+    <tr><td>チップス</td><td>80〜160g</td><td>6,000円〜</td></tr>
+    <tr><td>チップス大容量</td><td>600g</td><td>25,000円</td></tr>
+    <tr><td>漬物（甘酢／味噌漬）</td><td>200g×2〜4</td><td>11,000円〜</td></tr>
+    <tr><td>詰め合わせ</td><td>複数点</td><td>17,000円〜</td></tr>
+    <tr><td>定期便（パウダー6回）</td><td>計1.2kg</td><td>84,000円</td></tr>
+  </tbody>
+</table>
+
+<h3>3-3. 高単価（1万円超）構成の典型</h3>
+<ol>
+  <li><strong>大容量加工品単品</strong>: チップス600g＝25,000円／パウダー5袋＝28,000円</li>
+  <li><strong>詰め合わせセット</strong>: 漬物＋パウダー＝17,000円〜／加工品6点セット</li>
+  <li><strong>定期便</strong>: パウダー6回コース＝84,000円</li>
+  <li><strong>第三者認証で上振れ</strong>: 有機JAS、FSSC22000、自然栽培</li>
+</ol>
+
+<!-- =========== 4. WINNING PATTERNS =========== -->
+<h2 id="winning">4. 勝ち商品の共通パターン</h2>
+
+<div class="grid-2">
+  <div class="card">
+    <h4>商品名（タイトル）</h4>
+    <ul>
+      <li><strong>3表記併記必須</strong>: 菊芋／キクイモ／きくいも</li>
+      <li>SEO狙いで効能語・産地・発送時期を全部詰め込む</li>
+      <li>必須ワード: 国産・無農薬・農薬不使用・有機・自然栽培・赤菊芋・イヌリン・食物繊維・低糖質・産地名</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h4>写真構成（5カット）</h4>
+    <ol>
+      <li>俯瞰の盛り盛りカット（土付き赤菊芋・量感）</li>
+      <li>断面ショット（クリーム色・シャキ感）</li>
+      <li>調理例（サラダ・きんぴら・素揚げ）</li>
+      <li>畑・収穫風景（生産者ストーリー）</li>
+      <li>栄養成分インフォグラフィック</li>
+    </ol>
+  </div>
+  <div class="card">
+    <h4>説明文の訴求軸（多い順）</h4>
+    <ol>
+      <li>健康（イヌリン／腸内環境／糖質）</li>
+      <li>栽培方法（無農薬／有機JAS／自然栽培）</li>
+      <li>産地</li>
+      <li>食感（シャキシャキ）と用途幅</li>
+      <li>生産者ストーリー</li>
+    </ol>
+  </div>
+  <div class="card">
+    <h4>レビューで褒められるポイント</h4>
+    <ul>
+      <li>パウダーで手軽に摂取</li>
+      <li>健康診断結果で試した／父親に</li>
+      <li>パリパリのチップスがお菓子のよう</li>
+      <li>汁物でもシャキシャキ食感</li>
+      <li>国産・自然栽培で安心</li>
+    </ul>
+  </div>
+</div>
+
+<h3>SKU階段の標準モデル</h3>
+<p>上位生産者はほぼ全員「お試し→主力→大容量→セット→定期便」の階段を持っている。最初は3段、後から拡張するのが現実的。</p>
+<table>
+  <thead><tr><th>段</th><th>例</th><th>寄付金額帯</th></tr></thead>
+  <tbody>
+    <tr><td>お試し</td><td>1kg 生芋 or パウダー50g</td><td>5,000〜8,000円</td></tr>
+    <tr><td>主力</td><td>2kg or パウダー100g</td><td>10,000〜14,000円</td></tr>
+    <tr><td>大容量</td><td>5kg or パウダー大袋</td><td>20,000円〜</td></tr>
+    <tr><td>セット</td><td>生＋加工 or 加工複数</td><td>17,000円〜</td></tr>
+    <tr><td>定期便</td><td>毎月／隔月 6回</td><td>50,000〜84,000円</td></tr>
+  </tbody>
+</table>
+
+<!-- =========== 5. MARKETING =========== -->
+<h2 id="marketing">5. マーケティング — 効能・ターゲット・訴求ワード</h2>
+
+<h3>5-1. 栄養・効能の事実ベース</h3>
+<table>
+  <thead><tr><th>項目</th><th>生菊芋100gあたり</th><th>備考</th></tr></thead>
+  <tbody>
+    <tr><td><strong>イヌリン含有量</strong></td><td><strong>約15〜20%</strong>（分析例で最大51.4g/100g）</td><td>全植物中トップクラス／チコリと並ぶ／ごぼうの約5倍</td></tr>
+    <tr><td>糖質</td><td><strong>わずか0.1g</strong></td><td>低糖質訴求の決定打</td></tr>
+    <tr><td>エネルギー</td><td>35kcal</td><td>低カロリー</td></tr>
+    <tr><td>食物繊維</td><td>2.2g</td><td>（イヌリン以外）</td></tr>
+    <tr><td>カリウム</td><td>610mg</td><td>多め</td></tr>
+  </tbody>
+</table>
+
+<div class="callout ok">
+  <div class="callout-title">引用可能な公的研究</div>
+  農研機構PDF「朝の菊芋摂取で一日の血糖値上昇が抑制された」（<a href="https://www.naro.go.jp/laboratory/brain/sip/sip1_topix_4-3-10.pdf">naro.go.jp</a>）— 「研究では〜と報告されています（出典明記）」の形なら商品ページでも掲載可。
+</div>
+
+<h3>5-2. ターゲット層（4軸）</h3>
+<div class="grid-2">
+  <div class="card">
+    <h4>① 健康診断値が気になる層</h4>
+    <p>50〜70代男女。血糖値・コレステロール・体重を気にして自分用に購入。最大ボリュームゾーン。</p>
+  </div>
+  <div class="card">
+    <h4>② 腸活・美容層</h4>
+    <p>40〜50代女性。イヌリン＝プレバイオティクス文脈。Instagram・健康メディアでの情報接触多い。</p>
+  </div>
+  <div class="card">
+    <h4>③ ロカボ・糖質制限実践者</h4>
+    <p>30〜50代男女。糖質0.1gという数値が直接刺さる。料理する層が多くレシピ訴求が効く。</p>
+  </div>
+  <div class="card">
+    <h4>④ 贈答（親へ）需要</h4>
+    <p>レビューに頻出。「父にあげている」「親の健康診断結果を受けて」など。ふるさと納税の節税×親孝行軸。</p>
+  </div>
+</div>
+
+<h3>5-3. 検索される関連キーワード（推定上位）</h3>
+<p>菊芋 効果 ／ 食べ方 ／ 血糖値 ／ イヌリン ／ 菊芋茶 ／ パウダー ／ レシピ ／ キクイモ ／ 糖尿病（検索意図は強いが商品コピーには使えない） ／ サプリ ／ 保存 ／ 効能 ／ 副作用 ／ 生 ／ 北海道</p>
+
+<h3>5-4. 競合カテゴリ内のポジション</h3>
+<table>
+  <thead><tr><th>食材</th><th>イヌリン</th><th>強み</th><th>弱み</th></tr></thead>
+  <tbody>
+    <tr><td><strong>菊芋</strong></td><td><strong>15〜20%</strong></td><td>含有量No.1／低糖質／生食可／調理多様</td><td>認知度中／旬限定</td></tr>
+    <tr><td>チコリ</td><td>15〜20%</td><td>含有量同等</td><td>日本で生鮮入手難／苦味</td></tr>
+    <tr><td>ごぼう</td><td>3〜4%</td><td>認知度高・常用</td><td>イヌリン少</td></tr>
+    <tr><td>ヤーコン</td><td>中</td><td>甘くて食べやすい</td><td>認知度低</td></tr>
+    <tr><td>長芋</td><td>少</td><td>認知度高・粘り</td><td>イヌリン訴求不可</td></tr>
+  </tbody>
+</table>
+<p>👉 <strong>「日本で買える食材のイヌリン王」</strong>がポジション。「ごぼうの約5倍の水溶性食物繊維」が効く比較訴求。</p>
+
+<!-- =========== 6. YAKUJI =========== -->
+<h2 id="yakuji">6. 薬機法・景表法の OK／NG 線引き</h2>
+
+<div class="callout warn">
+  <div class="callout-title">大前提</div>
+  菊芋（生鮮）は<strong>機能性表示食品ではない一般食品</strong>。「特定の機能性表示」は不可。ただし「成分が含まれる」「栄養補給」「健康維持」レベルはOK。
+</div>
+
+<h3 style="margin-top:24px;"><span class="pill pill-ok">OK</span> 一般食品で使える表現</h3>
+<table>
+  <thead><tr><th>カテゴリ</th><th>表現例</th></tr></thead>
+  <tbody>
+    <tr><td>成分含有</td><td>「イヌリン（水溶性食物繊維）を豊富に含みます」「100gあたり○gのイヌリンを含有」</td></tr>
+    <tr><td>栄養補給</td><td>「食物繊維の補給に」「不足しがちな食物繊維を補う」</td></tr>
+    <tr><td>健康維持のシーン</td><td>「健康維持を心がけている方に」「食生活が気になる方に」「中高年の毎日の食事に」</td></tr>
+    <tr><td>食材特性</td><td>「低糖質」「低カロリー」「デンプンをほとんど含まない」「ごぼうの○倍の食物繊維」</td></tr>
+    <tr><td>一般情報・引用</td><td>「○○大学・農研機構の研究では〜と報告されています（出典明記）」</td></tr>
+    <tr><td>食べ方訴求</td><td>「シャキシャキ生食もホクホク加熱も」「お茶・パウダー・サラダ・天ぷら」</td></tr>
+  </tbody>
+</table>
+
+<h3><span class="pill pill-ng">NG</span> 医薬品的効能の標榜（薬機法違反）</h3>
+<ul>
+  <li>「血糖値を下げる」「糖尿病に効く／予防する」「便秘が治る」</li>
+  <li>「痩せる」「脂肪を燃焼」「代謝を上げる」</li>
+  <li>「免疫力アップ」「デトックス」（医薬品的暗示と判断されやすい）</li>
+  <li>「○○病に」「○○症状改善」</li>
+  <li>体験談で「飲んだら血糖値が下がった」等の断定（景表法・優良誤認）</li>
+  <li>ハッシュタグ「#糖尿病対策」「#血糖値ダウン」も同様にアウト</li>
+  <li>俗称「天然のインスリン」もメディアでは出るが、商品ページでは回避推奨</li>
+</ul>
+
+<div class="callout warn">
+  <div class="callout-title">グレー → 安全策</div>
+  「血糖値が気になる方の食生活に」は病名に触れない生活シーン訴求としてギリギリOKとされやすいが、商品の機能として書くと黒寄り。<br>
+  <strong>安全策：菊芋自体の機能効能には触れず、「イヌリン（水溶性食物繊維）を豊富に含む食材として注目されています」に留める。</strong>
+</div>
+
+<h3>表記ルール — 栽培方法</h3>
+<table>
+  <thead><tr><th>表現</th><th>可否</th><th>条件</th></tr></thead>
+  <tbody>
+    <tr><td>「無農薬」</td><td><span class="pill pill-ng">禁止</span></td><td>農水省ガイドラインで使用不可（誤認誘発のため）</td></tr>
+    <tr><td>「農薬不使用」「化学肥料不使用」</td><td><span class="pill pill-ok">可</span></td><td>事実なら使用可。表示ガイドライン遵守</td></tr>
+    <tr><td>「特別栽培農産物」</td><td><span class="pill pill-ok">可</span></td><td>節減対象農薬50%以下＋化学肥料窒素50%以下／都道府県確認制度あり</td></tr>
+    <tr><td>「自然栽培」「天然栽培」</td><td><span class="pill pill-ok">可</span></td><td>特別栽培ラベル併用禁止／独立した一括表示欄使用</td></tr>
+    <tr><td>「有機」「オーガニック」</td><td><span class="pill pill-grey">要認証</span></td><td>有機JAS取得が必要</td></tr>
+  </tbody>
+</table>
+
+<!-- =========== 7. PLANNING =========== -->
+<h2 id="planning">7. 商品企画 — 保存・物流・加工・許可</h2>
+
+<h3>7-1. 保存条件（生菊芋）</h3>
+<div class="callout warn">
+  <div class="callout-title">サツマイモのカビ失敗と保存条件が「真逆」なので要注意</div>
+  サツマイモは13℃以上の高めの温度が必要。菊芋は<strong>低温＋高湿度</strong>が安定。冷蔵庫野菜室相当（5〜10℃）が現実解。最大の敵は「水分付着」「結露」「常温長期放置」。
+</div>
+<ul>
+  <li><strong>最適：温度10〜13℃／湿度90%</strong>（土付き、暗所、通気）</li>
+  <li><strong>土付き＞洗い</strong>: 水洗いすると傷みやすい。<strong>土付きが大原則</strong></li>
+  <li>冷蔵（土付き＋新聞紙＋ビニール／野菜室）: 約1週間</li>
+  <li>土中保存（露地、寒冷期）: 2ヶ月以上 → 道東は雪の下越冬OK</li>
+  <li>冷凍（皮剥き・カット）: 約1ヶ月</li>
+  <li>乾燥スライス: 2〜3ヶ月</li>
+</ul>
+
+<h3>7-2. 物流</h3>
+<ul>
+  <li>菊芋は皮が薄く水分多めで、じゃがいもより劣化が早い → <strong>通年クール便（冷蔵5℃帯）を標準</strong>に</li>
+  <li>梱包：段ボール推奨（発泡スチロールNG、冷気が通らない）／新聞紙でくるみ通気性確保／緩衝材は紙系</li>
+  <li>土は軽く落とす程度で残す（過剰な土落としは皮を傷める）</li>
+  <li>発送前予冷：8℃以下で6時間以上</li>
+</ul>
+
+<h3>7-3. 加工バリエーションと食品衛生法（2023年1月改正後）</h3>
+<table>
+  <thead><tr><th>形態</th><th>必要な手続き</th><th>市場相場</th></tr></thead>
+  <tbody>
+    <tr><td>生菊芋（土付き／洗い）</td><td><strong>営業届出のみ</strong></td><td>1kg 1,500〜3,000円（小売）</td></tr>
+    <tr><td>菊芋茶（焙煎・乾燥）</td><td><strong>営業届出のみ</strong>（茶／茶代用品は密封包装食品製造業の対象外）</td><td>TB30包 2,000〜3,500円（小売）</td></tr>
+    <tr><td>乾燥菊芋（チップ／スライス）</td><td><strong>営業届出のみ</strong>（干しいも同様）</td><td>100g 1,500〜2,500円（小売）</td></tr>
+    <tr><td>菊芋パウダー（乾燥粉砕のみ）</td><td><strong>営業届出のみ</strong></td><td>100〜150g 2,000〜3,500円（小売）</td></tr>
+    <tr><td>菊芋ピクルス・漬物</td><td><strong>漬物製造業の許可必要</strong>（2024年6月完全移行）</td><td>—</td></tr>
+    <tr><td>フリーズドライ・調味加工品</td><td><strong>惣菜製造業／その他食品製造業の許可</strong></td><td>—</td></tr>
+  </tbody>
+</table>
+<p>※ 食品衛生責任者は全業態で必須。</p>
+
+<div class="callout ok">
+  <div class="callout-title">加工参入ハードルが下がっている</div>
+  茶・チップ・パウダーは2023年改正で許可不要（届出のみ）に。OEM打診すれば<strong>「ラベージブランドの菊芋茶／パウダー」</strong>が比較的低リスクで作れる。
+</div>
+
+<h3>7-4. 規格・収穫</h3>
+<ul>
+  <li><strong>北海道は11月収穫＋融雪後の春掘り</strong>の2段構え可能</li>
+  <li><strong>春掘り品は越冬で甘み増</strong>（イヌリン→果糖に変化）— 別海独自の訴求軸</li>
+  <li>1個約50g、1kgあたり約20個。流通推奨は5cm以上</li>
+  <li>「芽出し済み」品は可食だが見栄え悪化 → 加工に回すのが王道</li>
+</ul>
+
+<h3>7-5. ふるさと納税ページの必須記載</h3>
+<ul>
+  <li>内容量（kg・サイズ目安・個数感）</li>
+  <li><strong>保存方法</strong>（届いたら冷蔵庫野菜室、土付きのまま新聞紙＋ビニール） — 太字明記必須</li>
+  <li>賞味期限／推奨消費期限（冷蔵1週間、冷凍1ヶ月）</li>
+  <li>原材料・原産地（北海道別海町産）／加工地</li>
+  <li>アレルゲン情報</li>
+  <li>調理例リンク／簡易レシピ同梱</li>
+  <li>イヌリン含有量訴求（薬機法線守る）</li>
+</ul>
+
+<!-- =========== 8. BETSUKAI STRATEGY =========== -->
+<h2 id="betsukai-strategy">8. 別海町としての戦略提言</h2>
+
+<h3>8-1. 別海町固有の差別化軸（4本）</h3>
+<div class="grid-2">
+  <div class="card">
+    <h4>① 道東の冷涼地ストーリー</h4>
+    <p>遠別町（留萌）に対する道東の独自性。冷涼＋寒暖差大＋黒土でデンプン蓄積が抑えられイヌリンが充実しやすい、を訴求。</p>
+  </div>
+  <div class="card">
+    <h4>② 雪下越冬の春掘り</h4>
+    <p>11月秋掘り＋融雪後の春掘りの2段。<strong>「雪の下で糖化した春掘り菊芋」</strong>は他自治体にない時期×ストーリー軸。先行予約導線と相性◎。</p>
+  </div>
+  <div class="card">
+    <h4>③ 酪農の町×菊芋ポタージュ</h4>
+    <p>別海ミルク・チーズと組み合わせた「菊芋×牛乳ポタージュキット」セット案。土壌・堆肥・循環農業ストーリーも語れる。<strong>中長期で1万円超ゾーンへの参入路。</strong></p>
+  </div>
+  <div class="card">
+    <h4>④ ラベージ・馬込さん個人ブランド</h4>
+    <p>志布志村留農園・糸島ボンテール農園・遠別農業高校など、上位生産者はほぼ「顔の見える農園」軸。馬込さんの来歴・栽培哲学を前面に。</p>
+  </div>
+</div>
+
+<h3>8-2. 価格戦略の提案</h3>
+<table>
+  <thead><tr><th>段</th><th>SKU案</th><th>寄付金額（提案）</th><th>根拠</th></tr></thead>
+  <tbody>
+    <tr><td>お試し</td><td>生菊芋 1kg（土付き・赤）</td><td>6,000円</td><td>遠別比+α、お試し導線</td></tr>
+    <tr><td>主力</td><td>生菊芋 2kg（土付き・赤）</td><td>10,000円</td><td>5,000円/kg＝遠別より道東プレミアム</td></tr>
+    <tr><td>主力</td><td>生菊芋 3kg（土付き・赤）</td><td>14,000円</td><td>遠別=12,000円より2,000円高プレミアム</td></tr>
+    <tr><td>大容量</td><td>生菊芋 5kg</td><td>22,000円</td><td>リピーター・ハードユーザー向け</td></tr>
+    <tr><td>春掘り限定</td><td>雪下越冬 春掘り 2kg</td><td>12,000円</td><td>時期限定・希少訴求でプレミア</td></tr>
+    <tr><td>セット（中長期）</td><td>菊芋＋別海牛乳＋ポタージュレシピ</td><td>15,000〜18,000円</td><td>地域差別化の本命</td></tr>
+    <tr><td>加工（中長期）</td><td>菊芋茶・パウダー（OEM）</td><td>10,000〜14,000円</td><td>沼田町ベンチマーク</td></tr>
+  </tbody>
+</table>
+
+<h3>8-3. 別海町既存返礼品との並べ方</h3>
+<ul>
+  <li>別海町じゃがいも 10kg=7,500円帯と寄付額が近接 → <strong>カテゴリで分ける</strong>必要。「健康食品」カテゴリの方が単価上限が高く、勝負しやすい</li>
+  <li>カテゴリラベル候補: 「健康食品」「野菜・きのこ」「いも類」</li>
+  <li>「乳産地の土で育つ菊芋」という別海町ならではのユニークポジションが取れる</li>
+</ul>
+
+<h3>8-4. タイトル案（薬機法セーフ）</h3>
+<ul>
+  <li>【北海道別海町産】農薬不使用 生赤菊芋 2kg／イヌリン豊富な水溶性食物繊維スーパーフード／菊芋 キクイモ きくいも</li>
+  <li>【先行予約・春掘り】雪下越冬で甘み増 北海道別海町産 赤菊芋 2kg／酪農の町の畑から</li>
+  <li>道東・別海町ラベージ 馬込農園の菊芋 3kg／低糖質・水溶性食物繊維／健康維持を心がける方に</li>
+</ul>
+
+<!-- =========== 9. SOURCES =========== -->
+<h2 id="sources">9. 参考リンク</h2>
+
+<h3>道内競合</h3>
+<ul class="source-list">
+  <li><a href="https://www.furusato-tax.jp/product/detail/01438/4936865">沼田町 菊芋茶 3袋入り（ふるさとチョイス）</a></li>
+  <li><a href="https://furu-sato.com/hokkaido/438">北海道沼田町 返礼品一覧</a></li>
+  <li><a href="https://hokkaidodo.jp/furusato-nozei/s/01438numata/">北海道沼田町（hokkaidodo）</a></li>
+  <li><a href="https://fukutsu-times.com/furusatonouzei/f014869-embetsu/">北海道遠別町ふるさと納税返礼品</a></li>
+  <li><a href="https://www.furusato-tax.jp/city/product/01486">遠別町産 土付き菊芋 商品ページ</a></li>
+</ul>
+
+<h3>全国の主要競合</h3>
+<ul class="source-list">
+  <li><a href="https://furunavi.jp/product_detail.aspx?pid=1205129">青森五所川原 赤菊芋ごぼう茶</a></li>
+  <li><a href="https://furunavi.jp/product_detail.aspx?pid=1275300">三重明和町 生菊芋 1kg</a></li>
+  <li><a href="https://www.furusato-tax.jp/product/detail/24442/5444584">明和町 菊芋 加工品6点セット</a></li>
+  <li><a href="https://furusato.ana.co.jp/donation/g/g08542-GM2022148/">茨城五霞町 菊芋甘酢漬け</a></li>
+  <li><a href="https://www.furusatonouzei.daimaru-matsuzakaya.jp/product/085421-178808/">五霞町 菊芋パウダー5袋（28,000円）</a></li>
+  <li><a href="https://kabuand.com/furusato/products/re54pxy0jmp6r94v06d2yhcbx0">茨城つくば 自然栽培の菊芋5kg</a></li>
+  <li><a href="https://www.furusato-tax.jp/product/detail/23211/4940443">愛知豊田 香嵐渓 菊芋味噌漬</a></li>
+  <li><a href="https://furusato.mynavi.jp/products/detail/27e317a89474f08d7b6fdfeae56a5be6/">福岡糸島 菊いもチップス</a></li>
+  <li><a href="https://www.furusato-tax.jp/product/detail/43210/5703590">熊本菊池 白金の森農園 菊芋チップス600g</a></li>
+  <li><a href="https://item.rakuten.co.jp/f434035-ozu/10000154/">熊本大津 選べる菊芋パウダーセット</a></li>
+  <li><a href="https://www.furusato-tax.jp/product/detail/45206/5456157">宮崎日向 有機JAS 菊芋パウダー定期便6回</a></li>
+  <li><a href="https://www.furusato-tax.jp/product/detail/46221/4607455">鹿児島志布志 自然栽培 菊芋粉末270g</a></li>
+</ul>
+
+<h3>道内民間流通（ベンチマーク）</h3>
+<ul class="source-list">
+  <li><a href="https://item.rakuten.co.jp/kikunosukehonpo/kikuimo-red-5kg-a-001/">菊之助本舗 遠別産 赤菊芋5kg</a></li>
+  <li><a href="https://www.taberare.com/c/category/vegetable/t00261-008">余湖農園 北海道産 菊芋5kg</a></li>
+  <li><a href="https://ichimarushoten.com/">一丸商店（北海道の菊芋ポタージュ・チップス・茶）</a></li>
+  <li><a href="https://store.shopping.yahoo.co.jp/onbetsu-kikuimo/">北海道産菊芋販売店（音別系）</a></li>
+</ul>
+
+<h3>栄養・効能</h3>
+<ul class="source-list">
+  <li><a href="https://www.naro.go.jp/laboratory/brain/sip/sip1_topix_4-3-10.pdf">農研機構 朝の菊芋摂取と血糖値（PDF）</a></li>
+  <li><a href="https://asoshizen.com/hpgen/HPB/entries/12.html">菊芋・イヌリンの効能（阿蘇自然の恵み）</a></li>
+  <li><a href="https://blog.north-dish.com/food-trivia/kikuimo-nutrition/">菊芋の栄養と効能（NORTH DISH）</a></li>
+  <li><a href="https://www.foodslink.jp/syokuzaihyakka/syun/vegitable/kikuimo3.htm">旬の野菜百科 菊芋</a></li>
+  <li><a href="https://biolier.jp/column/infocat/column0074/">イヌリンの多い食べ物（帝人ビオリエ）</a></li>
+  <li><a href="https://furunavi.jp/discovery/knowledge_food/202409-jerusalem_artichoke/">菊芋の効能（ふるなび公式ブログ）</a></li>
+</ul>
+
+<h3>薬機法・景表法・表示ルール</h3>
+<ul class="source-list">
+  <li><a href="https://www.caa.go.jp/policies/policy/representation/extravagant_advertisement/assets/representation_cms214_221205_01.pdf">消費者庁 健康食品の景表法・健康増進法留意事項（PDF）</a></li>
+  <li><a href="https://www.caa.go.jp/policies/policy/food_labeling/foods_with_function_claims">消費者庁 機能性表示食品</a></li>
+  <li><a href="https://www.hokeniryo.metro.tokyo.lg.jp/anzen/kenko_shokuhin/ken_syoku/kanshi/kounou">東京都 健康食品の監視指導</a></li>
+  <li><a href="https://www.shingy.co.jp/column/ng-expression-healthfood/">健康食品のNG表現一覧（シンギー）</a></li>
+  <li><a href="https://www.89ji.com/lab/healthy-food/healthfood_advertising.html">薬機法 健康食品 OK/NG（薬事法広告研究所）</a></li>
+  <li><a href="https://www.maff.go.jp/j/jas/jas_kikaku/tokusai_a.html">農水省 特別栽培農産物に係る表示ガイドライン</a></li>
+  <li><a href="https://smartagri-jp.com/food/428">「無農薬」と「特別栽培農産物」は何が違う？（SMART AGRI）</a></li>
+</ul>
+
+<h3>保存・物流・加工・許可</h3>
+<ul class="source-list">
+  <li><a href="https://yamakura-nouen.co.jp/kikuimo-hozon/">菊芋の保存方法（やまくら農園）</a></li>
+  <li><a href="https://www.kikuimo.page/%E4%BF%9D%E5%AD%98%E6%96%B9%E6%B3%95">今日も明日も菊芋生活 保存方法</a></li>
+  <li><a href="https://foodslink.jp/syokuzaihyakka/syun/vegitable/kikuimo2.htm">菊芋の選び方と保存方法（旬の野菜百科）</a></li>
+  <li><a href="https://greensnap.co.jp/columns/grow_sunchoke_harvest">菊芋の収穫時期は10〜12月（GreenSnap）</a></li>
+  <li><a href="https://agri.mynavi.jp/2023_12_20_252665/">菊芋（キクイモ）とは？（マイナビ農業）</a></li>
+  <li><a href="https://www.mhlw.go.jp/content/001040871.pdf">密封包装食品製造業の対象食品変更（厚労省PDF）</a></li>
+  <li><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/01_00005.html">密封包装食品製造業について（厚労省）</a></li>
+  <li><a href="https://agri.mynavi.jp/2021_07_31_165758/">プロに聞く！夏の農産物発送のコツ（マイナビ農業）</a></li>
+  <li><a href="https://www.drink-oem.com/d-healthy-tea.html">健康茶の受託製造OEM一覧（飲料OEMコム）</a></li>
+</ul>
+
+<h3>レシピ・参考</h3>
+<ul class="source-list">
+  <li><a href="https://aomori-kikuimo.jp/recipe/">青森県菊芋協会 レシピ</a></li>
+  <li><a href="https://kinarino.jp/cat4/41240">菊芋の人気レシピ16選（キナリノ）</a></li>
+  <li><a href="https://airphoto.jp/blog/ec-061">ふるさと納税の写真の重要性（AirPhoto）</a></li>
+</ul>
+
+<hr>
+<p style="font-size: 12px; color: var(--muted); text-align: center; margin-top: 40px;">
+  リサーチ＆編集: Claude（Anthropic）／ 依頼者: 久保竜太郎（しるべ）／ 2026-05-13<br>
+  ※ 寄付金額・規格は2026年5月時点の情報。実装前に必ず一次ソースで再確認のこと。
+</p>
+
+</body>
+</html>
